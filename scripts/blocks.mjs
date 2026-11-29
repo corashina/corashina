@@ -1,18 +1,17 @@
 // Everything under the hero, drawn on one 900-unit grid with 16-unit gutters.
 // Each block is its own SVG. Their widths are chosen so that, placed edge to edge
-// at 25% / 33.333% / 66.667% / 100%, the panels line up with the hero's edges.
+// at 33.333% / 66.667% / 100%, the panels line up with the hero's edges.
 import { uid, f1, tx, vgrad, hgrad, rgrad, fontFaces, doc, SORA, SANS } from './lib.mjs';
 import { C } from './hero.mjs';
 import { ICONS } from './icons.mjs';
 
-export const GW = 900, GAP = 16, LW = (GW - 3 * GAP) / 4; // a link tile is 213 wide
+export const GW = 900, GAP = 16;
 const BORDER = '#1a3033', TRACK = '#132427';
 
 export const LINKS = [
-  { key: 'website', label: 'Website', href: 'https://tomasz-zielinski.com' },
+  { key: 'website', label: 'Website', href: 'https://corashina.github.io' },
   { key: 'email', label: 'Email', href: 'mailto:corashina@gmail.com' },
   { key: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/corashina' },
-  { key: 'blog', label: 'Blog', href: 'https://tomasz-zielinski.com/blog' },
 ];
 
 // [label, icon, tile colour, text colour]. Grouped by related tech, CV-relevant groups first.
@@ -54,15 +53,16 @@ function linkIcon(k, col) {
     website: `<circle r="7.5" ${S}/><path d="M-7.5 0H7.5M0 -7.5C-4 -3.5 -4 3.5 0 7.5M0 -7.5C4 -3.5 4 3.5 0 7.5" ${S}/>`,
     email: `<rect x="-8" y="-5.5" width="16" height="11" rx="1.5" ${S}/><path d="M-7 -4.5L0 1L7 -4.5" ${S}/>`,
     linkedin: `<rect x="-7.5" y="-7.5" width="15" height="15" rx="2" ${S}/><path d="M-3.5 -.5V4M-3.5 -3.6V-3.4M0 4V-.5M0 1.5C0 -1.5 3.8 -1.6 3.8 1.2V4" ${S}/>`,
-    blog: `<path d="M-6 6L-5 1.5L3.5 -7L7 -3.5L-1.5 5ZM1.5 -5L5 -1.5" ${S}/>`,
   }[k];
 }
-// Link SVG i is 225 wide and its tile sits at x = 4i, so the four tiles line up on the grid.
+// The link SVGs split the grid evenly (each W wide) and tile i sits at x = i * GAP / n
+// inside its SVG, so the tiles line up on the grid with GAP-wide gutters between them.
+export const LINK_WIDTH = `${+(100 / LINKS.length).toFixed(3)}%`;
 export function linkTile(l, i) {
-  const W = 225, H = 72, x = 4 * i, gl = uid('mg');
-  return out(W, H, `${panel(x, 0, LW, H)}<defs>${rgrad(gl, [[0, C.ember, 0.55], [1, C.ember, 0]])}</defs>
-<ellipse cx="${x + LW / 2}" cy="${H}" rx="70" ry="16" fill="url(#${gl})" class="flick" style="animation-delay:${(i * 0.45).toFixed(2)}s"/>
-<g transform="translate(${x + LW / 2} 26)">${linkIcon(l.key, C.hot)}</g>${tx(x + LW / 2, 54, l.label, { f: SORA, s: 14, w: 500, c: C.tx, a: 'middle', ls: 0.3 })}`, l.label);
+  const n = LINKS.length, W = GW / n, LW = (GW - (n - 1) * GAP) / n, H = 72, x = (i * GAP) / n, gl = uid('mg');
+  return out(W, H, `${panel(+f1(x), 0, +f1(LW), H)}<defs>${rgrad(gl, [[0, C.ember, 0.55], [1, C.ember, 0]])}</defs>
+<ellipse cx="${f1(x + LW / 2)}" cy="${H}" rx="70" ry="16" fill="url(#${gl})" class="flick" style="animation-delay:${(i * 0.45).toFixed(2)}s"/>
+<g transform="translate(${f1(x + LW / 2)} 26)">${linkIcon(l.key, C.hot)}</g>${tx(f1(x + LW / 2), 54, l.label, { f: SORA, s: 14, w: 500, c: C.tx, a: 'middle', ls: 0.3 })}`, l.label);
 }
 
 // ---- stack ----------------------------------------------------------------
