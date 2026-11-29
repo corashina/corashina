@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/hero.svg" width="100%" alt="Tomasz Zielinski. Full-stack developer. I build business software for a living and games for fun."></p>
 
-<p align="center"><a href="https://tomasz-zielinski.com"><img src="./assets/link-website.svg" width="25%" alt="Website"></a><a href="mailto:corashina@gmail.com"><img src="./assets/link-email.svg" width="25%" alt="Email"></a><a href="https://www.linkedin.com/in/corashina"><img src="./assets/link-linkedin.svg" width="25%" alt="LinkedIn"></a><a href="https://tomasz-zielinski.com/blog"><img src="./assets/link-blog.svg" width="25%" alt="Blog"></a></p>
+<p align="center"><a href="https://corashina.github.io"><img src="./assets/link-website.svg" width="33.333%" alt="Website"></a><a href="mailto:corashina@gmail.com"><img src="./assets/link-email.svg" width="33.333%" alt="Email"></a><a href="https://www.linkedin.com/in/corashina"><img src="./assets/link-linkedin.svg" width="33.333%" alt="LinkedIn"></a></p>
 
 <p align="center"><img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, React, JavaScript, React Native, Expo, C#, .NET, Azure, SQL, Node.js, Google Gemini, Google Cloud, n8n, GitHub Actions, Kotlin, Java, Android, Flutter, Three.js, WebGL, GLSL, Rust, Bevy, WebAssembly"></p>
 

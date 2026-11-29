@@ -4,10 +4,10 @@ import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, esc } from './lib.mjs';
 import { NAME, TAG, LINE } from './hero.mjs';
-import { LINKS, STACK } from './blocks.mjs';
+import { LINKS, LINK_WIDTH, STACK } from './blocks.mjs';
 
 const RAW = 'https://raw.githubusercontent.com/corashina/corashina/output';
-const links = LINKS.map((l) => `<a href="${l.href}"><img src="./assets/link-${l.key}.svg" width="25%" alt="${l.label}"></a>`).join('');
+const links = LINKS.map((l) => `<a href="${l.href}"><img src="./assets/link-${l.key}.svg" width="${LINK_WIDTH}" alt="${l.label}"></a>`).join('');
 
 const md = `<p align="center"><img src="./assets/hero.svg" width="100%" alt="${esc(`${NAME}. ${TAG}. ${LINE}`)}"></p>
 
