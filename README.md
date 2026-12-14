@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://corashina.github.io"><img src="./assets/link-website.svg" width="33.333%" alt="Website"></a><a href="mailto:corashina@gmail.com"><img src="./assets/link-email.svg" width="33.333%" alt="Email"></a><a href="https://www.linkedin.com/in/corashina"><img src="./assets/link-linkedin.svg" width="33.333%" alt="LinkedIn"></a></p>
 
-<p align="center"><img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, React, JavaScript, React Native, Expo, C#, .NET, Azure, SQL, Node.js, Google Gemini, Google Cloud, n8n, GitHub Actions, Kotlin, Java, Android, Flutter, Three.js, WebGL, GLSL, Rust, Bevy, WebAssembly"></p>
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, React, Redux, Next.js, React Native, Expo, Kotlin, Android, Node.js, C#, .NET, SQL, MongoDB, Azure, Cloudflare, Docker, GitHub Actions, Linux, Python, Claude, MCP, Google Gemini, Rust, WebAssembly"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/corashina/corashina/output/languages.svg" width="33.333%" alt="Most used languages"><img src="https://raw.githubusercontent.com/corashina/corashina/output/activity.svg" width="66.667%" alt="Contributions over the last 30 days"></p>
 

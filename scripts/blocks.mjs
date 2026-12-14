@@ -16,11 +16,10 @@ export const LINKS = [
 
 // [label, icon, tile colour, text colour]. Grouped by related tech, CV-relevant groups first.
 export const STACK = [
-  ['TypeScript', 'typescript', '#3178C6'], ['React', 'react', '#61DAFB', '#000'], ['JavaScript', 'javascript', '#F7DF1E', '#000'], ['React Native', 'react', '#61DAFB', '#000'], ['Expo', 'expo', '#000020'],
-  ['C#', 'csharp', '#239120'], ['.NET', 'dotnet', '#512BD4'], ['Azure', 'azure', '#0078D4'], ['SQL', 'sql', '#CC2927'], ['Node.js', 'nodedotjs', '#339933'],
-  ['Google Gemini', 'googlegemini', '#8E75B2'], ['Google Cloud', 'googlecloud', '#4285F4'], ['n8n', 'n8n', '#EA4B71'], ['GitHub Actions', 'githubactions', '#2088FF'],
-  ['Kotlin', 'kotlin', '#7F52FF'], ['Java', 'openjdk', '#ED8B00'], ['Android', 'android', '#3DDC84', '#000'], ['Flutter', 'flutter', '#02569B'],
-  ['Three.js', 'threedotjs', '#000000'], ['WebGL', 'webgl', '#990000'], ['GLSL', 'opengl', '#5586A4'], ['Rust', 'rust', '#B7410E'], ['Bevy', 'bevy', '#232326'], ['WebAssembly', 'webassembly', '#654FF0'],
+  ['TypeScript', 'typescript', '#3178C6'], ['React', 'react', '#61DAFB', '#000'], ['Redux', 'redux', '#764ABC'], ['Next.js', 'nextdotjs', '#000000'], ['React Native', 'react', '#61DAFB', '#000'], ['Expo', 'expo', '#000020'],
+  ['Kotlin', 'kotlin', '#7F52FF'], ['Android', 'android', '#3DDC84', '#000'], ['Node.js', 'nodedotjs', '#339933'], ['C#', 'csharp', '#239120'], ['.NET', 'dotnet', '#512BD4'], ['SQL', 'sql', '#CC2927'],
+  ['MongoDB', 'mongodb', '#47A248'], ['Azure', 'azure', '#0078D4'], ['Cloudflare', 'cloudflare', '#F38020'], ['Docker', 'docker', '#1D63ED'], ['GitHub Actions', 'githubactions', '#2088FF'], ['Linux', 'linux', '#FCC624', '#000'],
+  ['Python', 'python', '#3776AB'], ['Claude', 'claude', '#D97757'], ['MCP', 'modelcontextprotocol', '#000000'], ['Google Gemini', 'googlegemini', '#8E75B2'], ['Rust', 'rust', '#B7410E'], ['WebAssembly', 'webassembly', '#654FF0'],
 ];
 
 const CSS = `@keyframes sweep{0%{transform:translateX(-260px)}60%,100%{transform:translateX(1160px)}}.sweep{animation:sweep 7s ease-in-out infinite}
